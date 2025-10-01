@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Image Studio",
+  "description": "An AI-powered assistant to generate detailed image prompts from an uploaded image, and to generate multi-angle images from a text prompt.",
+  "requestFramePermissions": []
+}
